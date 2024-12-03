@@ -7,7 +7,7 @@ The application uses internal interfaces to manage communication between compone
 2. **Controller → View**: Updates the UI based on user interactions.
 
 ## External Interfaces
-### [!ENTSO-E API](https://uat-transparency.entsoe.eu/content/static_content/Static%20content/web%20api/new_web_api_documentation.html)
+### [ENTSO-E API](https://uat-transparency.entsoe.eu/content/static_content/Static%20content/web%20api/new_web_api_documentation.html)
 - **Purpose**: To fetch electricity pricing and usage data.
 - **Input**: API requests in XML format.
 - **Output**: Parsed electricity data for visualization.
