@@ -14,6 +14,12 @@ ECTrack is a desktop application designed to visualize trends in electricity usa
 - **Java 17**: Programming language for the application's core logic.
 - **XML Parsing Libraries**: To handle data retrieval and parsing.
 
-[Go to System Architecture](System-Architecture)
+## Navigation
+- [System Architecture](System-Architecture)
+- [Boundaries and Interfaces](Boundaries-and-Interfaces)
+- [Components and Responsibilities](Components-and-Responsibilities)
+- [Design Decisions](Design-Decisions)
+- [Self-Evaluation](Self-Evaluation)
+- [AI Utilization](AI-Utilization)
 
 
