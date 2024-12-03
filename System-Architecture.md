@@ -9,7 +9,7 @@ ECTrack is designed using the **Model-View-Controller (MVC)** architecture. This
 - **Controller**: Manages interactions between the Model and View.
 
 ### Diagram
-![High-Level Diagram](..\docs\images\proto_arch_diagram.png)
+![High-Level Diagram](images\proto_arch_diagram.png)
 
 ## Component Relationships
 - **View → Controller**: Sends user inputs for processing.
